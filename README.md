@@ -3,7 +3,8 @@
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
 
 <p>
-  <img height="20" src="https://github.spoko.space/icon?name=mail&color=0d87cd" align="absmiddle" /> <strong>E-mail:</strong> jesielvieira.dev@gmail.com
+  <img height="30" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=30" align="absmiddle" />
+  <strong style="font-size:20px">E-mail: jesielvieira.dev@gmail.com</strong>
 </p>
 
 <a href="https://jesi-portfolio.vercel.app/" title="Meu portfólio"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Portfólio" /></a>
