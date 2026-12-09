@@ -1,14 +1,14 @@
-### Custom websites & web apps — fast, modern, built to last.
+Criação de sites & desenvolvimento de apps.
 
 <p>
-  <a href="https://spoko.space" title="spoko.space — website"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Website" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/szymonberski/" title="LinkedIn — Szymon Berski"><img height="40" src="https://github.spoko.space/icon?name=linkedin&color=0d87cd&size=40&circle=1&opacity=0.12" alt="LinkedIn" /></a>
+<a href="https://jesi-portfolio.vercel.app/" title="Meu Portfólio" target="_blank" rel="noopener noreferrer">
+<img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Website" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram — Jesiel Vieira" target="_blank" rel="noopener noreferrer">
+<img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" />
+</a>
 </p>
-
-</div>
-
----
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/profile?v=5&theme=light&chamfer=12">
