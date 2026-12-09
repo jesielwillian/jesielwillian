@@ -1,13 +1,13 @@
-## Criação de sites & desenvolvimento de apps.
+### Criação de sites & desenvolvimento de apps.
 
 <p>
-<a href="https://jesi-portfolio.vercel.app/" title="Meu Portfólio" target="_blank" rel="noopener noreferrer">
-<img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Website" />
-</a>
-&nbsp;
-<a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram — Jesiel Vieira" target="_blank" rel="noopener noreferrer">
-<img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" />
-</a>
+  <a href="https://jesi-portfolio.vercel.app/" title="Meu Portfólio">
+    <img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Website" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram">
+    <img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" />
+  </a>
 </p>
 
 <picture>
