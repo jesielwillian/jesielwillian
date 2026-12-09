@@ -1,6 +1,6 @@
 <div align="left">
 
-### 💻 Criação de sites modernos, responsivos e de alto desempenho.
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
 
 <p>
   📱 <strong>Telefone:</strong> (18) 99124-3016
