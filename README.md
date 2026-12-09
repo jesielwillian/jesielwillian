@@ -35,16 +35,3 @@
 <div align="center">
   <img src="https://yourinsights.vercel.app/api/insight?username=jesielwillian&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=true&summary=true&profile=false" alt="Estatísticas do GitHub" />
 </div>
-##
-
-## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=share-2&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Redes Sociais e Contato
-
-<div align="center">
-  <a href="https://www.instagram.com/jesielvieira.dev/" target="_blank">
-    <img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="https://wa.me/5518991243016" target="_blank">
-    <img height="40" src="https://github.spoko.space/icon?name=message-circle&color=0d87cd&size=40&circle=1&opacity=0.12" alt="WhatsApp" />
-  </a>
-</div>
