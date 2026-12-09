@@ -3,14 +3,11 @@
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
 
 <p>
-  <img height="25" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=25" align="absmiddle" />
-  <strong style="font-size:20px">E-mail: jesielvieira.dev@gmail.com</strong>
-</p>
-
-<p>
-  <a href="https://jesi-portfolio.vercel.app/" title="Meu portfólio"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Portfólio" /></a>
+  <a href="https://jesi-portfolio.vercel.app/" title="Conheça meu portfólio e meus serviços de criação de sites"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Criação de Sites" /></a>
   &nbsp;
-  <a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram — Jesiel Vieira"><img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/jesielvieira.dev/" title="Entre em contato pelo Instagram para criar seu site"><img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" /></a>
+  &nbsp;
+  <a href="mailto:jesielvieira.dev@gmail.com" title="Solicite um orçamento para criação de sites pelo e-mail"><img height="40" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Solicitar orçamento por e-mail" /></a>
 </p>
 
 </div>
