@@ -1,26 +1,96 @@
-## Oiii eu sou a Rafaella Ballerini, criadora de conteúdo de programação e tecnologia!
+### Custom websites & web apps — fast, modern, built to last.
 
-Pessoal que veio atrás do **Github Stats:** a API provavelmente saiu do ar nesse período,
-mas você pode adicionar a sua própria, seguindo esse [tutorial](https://github.com/anuraghazra/github-readme-stats/blob/master/readme.md#deploy-on-your-own-vercel-instance)
+<p>
+  <a href="https://spoko.space" title="spoko.space — website"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Website" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/szymonberski/" title="LinkedIn — Szymon Berski"><img height="40" src="https://github.spoko.space/icon?name=linkedin&color=0d87cd&size=40&circle=1&opacity=0.12" alt="LinkedIn" /></a>
+</p>
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 </div>
-  
-  ##
- 
-<div> 
-  <a href="https://www.youtube.com/channel/UC_-uuuZbY0AAt9CViNzvc-Q" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/rafaballerini" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="https://www.twitch.tv/rafaballerinii" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/wagxzStdcR" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:contatorafaballerini@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/rafaella-ballerini-45875016a" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/profile?v=5&theme=light&chamfer=12">
+  <img src="https://github.spoko.space/profile?v=5&chamfer=12" alt="GitHub Profile" width="100%" />
+</picture>
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=user&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> About Me
+
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Running **[SPOKO SPACE](https://spoko.space)** — custom websites & web apps
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> 15+ years of experience building for the web
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focused on **performance** — hitting 90–100 in Google PageSpeed
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Based in Bielsko-Biała, working with clients worldwide
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tech Stack
+
+<a href="https://github.com/spokospace">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&theme=light&chamfer=12&title=0">
+  <img src="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&chamfer=12&title=0" alt="Tech Stack" width="100%" />
+</picture>
+</a>
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=folder&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Open Source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/filament-ops-notify">Filament Ops Notify</a></b><br>
+      Ops notifications (inquiries, errors, builds) for Laravel + Filament panels, delivered to Telegram.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/Enhanced-WP-REST-API">Enhanced WP REST API</a></b><br>
+      Extends WordPress REST API with additional fields and optimizations for headless setups (Astro, Next.js, Nuxt).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/spoko-labels">spoko labels</a></b><br>
+      Print labels on NIIMBOT printers straight from the browser over Web Bluetooth. No driver, no desktop app.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/astro-split-build">astro-split-build</a></b><br>
+      Build a large multi-locale Astro site one locale at a time, merge the builds, and fail on broken assets, links and hreflang.
+    </td>
+  </tr>
+</table>
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=trophy&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> GitHub Stats
+
+<a href="https://github.com/spokospace">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stats?v=6&theme=light&chamfer=12&title=0">
+  <img src="https://github.spoko.space/stats?v=6&chamfer=12&title=0" alt="GitHub Stats" width="100%" />
+</picture>
+</a>
+
+<br />
+
+<a href="https://github.com/spokospace">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/langs?v=9&theme=light&chamfer=12&exclude_repo=bold_wp_theme,GoogleMapRoute">
+  <img src="https://github.spoko.space/langs?v=9&chamfer=12&exclude_repo=bold_wp_theme,GoogleMapRoute" alt="Top Languages" width="100%" />
+</picture>
+</a>
+
+<br />
+
+<a href="https://github.com/spokospace">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/streak?v=7&theme=light&chamfer=12">
+  <img src="https://github.spoko.space/streak?v=7&chamfer=12" alt="Contribution Streak" width="100%" />
+</picture>
+</a>
+
+---
+
+*Fast, modern website? [Let's talk.](https://spoko.space)*
