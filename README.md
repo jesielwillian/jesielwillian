@@ -26,3 +26,10 @@
 ---
 
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tecnologias
+
+<a href="https://github.com/jesielwillian">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stack?v=9&techs=JavaScript%2CCSS%2CHTML%2CPHP%2CReact%2CTypeScript%2CNode.js%2CMySQL%2CSupabase%2CWordPress%2CFigma&theme=light&chamfer=12&title=0">
+  <img src="https://github.spoko.space/stack?v=9&techs=JavaScript%2CCSS%2CHTML%2CPHP%2CReact%2CTypeScript%2CNode.js%2CMySQL%2CSupabase%2CWordPress%2CFigma&chamfer=12&title=0" alt="Tecnologias" width="100%" />
+</picture>
+</a>
