@@ -1,6 +1,6 @@
 <div align="center">
 
-### Criação de sites e desenvolvimento de aplicações web.
+### 💻 Criação de sites e desenvolvimento de aplicações web.
 
 <p>
 <a href="https://jesi-portfolio.vercel.app/" title="Meu portfólio"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Portfólio" /></a>
