@@ -1,6 +1,6 @@
 <div align="left">
 
-## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=laptop&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
 
 <p>
   <img height="30" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=30" align="absmiddle" />
