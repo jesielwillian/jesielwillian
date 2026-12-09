@@ -23,10 +23,13 @@ Olá! Meu nome é **Jesiel Willian Vieira**, sou apaixonado por tecnologia, prog
 
 Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e desenvolver projetos que proporcionem boas experiências aos usuários.
 
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Desenvolvendo **sites e aplicações web personalizadas.**
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> Mais de 3 anos de experiência em desenvolvimento web.
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Comprometido com a qualidade, inovação e satisfação dos clientes.
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Localizado em **Cândido Mota – SP**, atendendo clientes de todo o Brasil.
+<p><img height="24" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Desenvolvendo <strong>sites e aplicações web personalizadas.</strong></p>
+
+<p><img height="24" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> Mais de 3 anos de experiência em desenvolvimento web.</p>
+
+<p><img height="24" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Comprometido com a qualidade, inovação e satisfação dos clientes.</p>
+
+<p><img height="24" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Localizado em <strong>Cândido Mota – SP</strong>, atendendo clientes de todo o Brasil.</p>
 
 ---
 
