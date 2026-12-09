@@ -1,4 +1,4 @@
-<div align="right">
+<div align="left">
 
 ### 💻 Criação de sites modernos, responsivos e de alto desempenho.
 
