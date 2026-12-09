@@ -1,78 +1,98 @@
 <div align="center">
-<h1>Jesiel Willian</h1>
 
-Criação de sites e desenvolvimento de aplicações web — modernos, rápidos e eficientes.
+### Criação de sites e desenvolvimento de aplicações web.
 
 <p>
 <a href="https://jesi-portfolio.vercel.app/" title="Meu portfólio"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Portfólio" /></a>
 &nbsp;
-<a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram — Jesiel Willian"><img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" /></a>
+<a href="https://www.instagram.com/jesielvieira.dev/" title="Instagram — Jesiel Vieira"><img height="40" src="https://github.spoko.space/icon?name=instagram&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Instagram" /></a>
 </p>
+
 </div>
 
+---
+
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/profile?v=5&theme=light&chamfer=12">
-<img src="https://github.spoko.space/profile?v=5&chamfer=12" alt="Perfil do GitHub" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/profile?v=5&theme=light&chamfer=12">
+  <img src="https://github.spoko.space/profile?v=5&chamfer=12" alt="GitHub Profile" width="100%" />
 </picture>
 
-<img height="30" style="height:30px" src="https://github.spoko.space/icon?name=user&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Sobre mim
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Desenvolvendo sites e aplicações web personalizadas
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> Apaixonado por tecnologia e desenvolvimento web
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focado em desempenho, otimização e experiência do usuário
-<img height="24" style="height:24px" src="https://github.spoko.space/icon?name=globe&color=0d87cd" align="absmiddle" /> Desenvolvendo soluções digitais para clientes e negócios
-<img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tecnologias
+---
 
-<a href="https://github.com/jesielwillian">
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=user&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> About Me
+
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Running **[SPOKO SPACE](https://spoko.space)** — custom websites & web apps
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> 15+ years of experience building for the web
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focused on **performance** — hitting 90–100 in Google PageSpeed
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Based in Bielsko-Biała, working with clients worldwide
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tech Stack
+
+<a href="https://github.com/spokospace">
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&theme=light&chamfer=12&title=0">
-<img src="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&chamfer=12&title=0" alt="Tecnologias utilizadas" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&theme=light&chamfer=12&title=0">
+  <img src="https://github.spoko.space/stack?v=9&techs=TypeScript%2CJavaScript%2CPHP%2CVue%2CAstro%2CReact%2CLaravel%2CTailwind%2CUnoCSS%2CNode.js%2CWordPress%2CMySQL%2CSupabase%2CFigma&chamfer=12&title=0" alt="Tech Stack" width="100%" />
 </picture>
 </a>
 
-<img height="30" style="height:30px" src="https://github.spoko.space/icon?name=folder&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Projetos
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=folder&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Open Source
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/jesielwillian?tab=repositories">Meus projetos</a></b><br>
-Confira meus projetos, aplicações e experimentos em desenvolvimento.
-</td>
-<td width="50%" valign="top">
-<b><a href="https://jesi-portfolio.vercel.app/">Meu portfólio</a></b><br>
-Conheça meus trabalhos e soluções desenvolvidas para a web.
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/filament-ops-notify">Filament Ops Notify</a></b><br>
+      Ops notifications (inquiries, errors, builds) for Laravel + Filament panels, delivered to Telegram.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/Enhanced-WP-REST-API">Enhanced WP REST API</a></b><br>
+      Extends WordPress REST API with additional fields and optimizations for headless setups (Astro, Next.js, Nuxt).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/spoko-labels">spoko labels</a></b><br>
+      Print labels on NIIMBOT printers straight from the browser over Web Bluetooth. No driver, no desktop app.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/spokospace/astro-split-build">astro-split-build</a></b><br>
+      Build a large multi-locale Astro site one locale at a time, merge the builds, and fail on broken assets, links and hreflang.
+    </td>
+  </tr>
 </table>
 
-<img height="30" style="height:30px" src="https://github.spoko.space/icon?name=trophy&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Estatísticas do GitHub
+---
 
-<a href="https://github.com/jesielwillian">
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=trophy&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> GitHub Stats
+
+<a href="https://github.com/spokospace">
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=jesielwillian&show_icons=true&theme=transparent&hide_border=true&locale=pt-br">
-<img src="https://github-readme-stats.vercel.app/api?username=jesielwillian&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas do GitHub" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/stats?v=6&theme=light&chamfer=12&title=0">
+  <img src="https://github.spoko.space/stats?v=6&chamfer=12&title=0" alt="GitHub Stats" width="100%" />
 </picture>
 </a>
 
 <br />
 
-<a href="https://github.com/jesielwillian">
+<a href="https://github.com/spokospace">
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jesielwillian&layout=compact&theme=transparent&hide_border=true&locale=pt-br">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jesielwillian&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/langs?v=9&theme=light&chamfer=12&exclude_repo=bold_wp_theme,GoogleMapRoute">
+  <img src="https://github.spoko.space/langs?v=9&chamfer=12&exclude_repo=bold_wp_theme,GoogleMapRoute" alt="Top Languages" width="100%" />
 </picture>
 </a>
 
 <br />
 
-<a href="https://github.com/jesielwillian">
+<a href="https://github.com/spokospace">
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jesielwillian&theme=transparent&hide_border=true&locale=pt_BR">
-<img src="https://streak-stats.demolab.com?user=jesielwillian&theme=transparent&hide_border=true" alt="Sequência de contribuições" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.spoko.space/streak?v=7&theme=light&chamfer=12">
+  <img src="https://github.spoko.space/streak?v=7&chamfer=12" alt="Contribution Streak" width="100%" />
 </picture>
 </a>
 
-<div align="center">
+---
 
-Precisa de um site moderno e rápido? Vamos conversar!
-
-</div>
+*Fast, modern website? [Let's talk.](https://spoko.space)*
