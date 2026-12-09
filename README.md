@@ -3,7 +3,7 @@
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Criação de Sites
 
 <p>
-  <img height="30" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=30" align="absmiddle" />
+  <img height="20" src="https://github.spoko.space/icon?name=mail&color=0d87cd&size=20" align="absmiddle" />
   <strong style="font-size:20px">E-mail: jesielvieira.dev@gmail.com</strong>
 </p>
 
