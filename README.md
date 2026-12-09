@@ -14,10 +14,11 @@
 
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=user&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Sobre Mim
 
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Desenvolvendo **sites e aplicações web personalizadas**
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> Mais de 3 anos de experiência em desenvolvimento web
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focado em **desempenho**, alcançando pontuações de 90–100 no Google PageSpeed
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Atendendo clientes do Brasil.
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Desenvolvendo **sites e aplicações web personalizadas.**
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> Mais de 15 anos de experiência em desenvolvimento web.
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focado em **desempenho**, alcançando pontuações de 90–100 no Google PageSpeed.
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Baseado em **Cândido Mota – SP**, atendendo clientes de todo o Brasil.
+
 ---
 
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tech Stack
