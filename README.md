@@ -27,5 +27,5 @@
 
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=code&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Tecnologias
 
-[![Languages and Tools](https://skillicons.dev/icons?i=nodejs,js,ts,react,express,nextjs,python,blender,linux,mongodb,unity,cs)](https://skillicons.dev)
+[![Linguagens e Ferramentas](https://skillicons.dev/icons?i=js,html,css,php,react,ts,nodejs,mysql,supabase,wordpress,figma)](https://skillicons.dev)
 ###
