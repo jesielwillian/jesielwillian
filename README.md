@@ -1,8 +1,12 @@
-<div align="center">
+<div align="right">
 
 ### 💻 Criação de sites modernos, responsivos e de alto desempenho.
-### 🚀 Desenvolvimento de aplicações web personalizadas e soluções digitais sob medida.
-### 🎨 Foco em design, tecnologia, otimização e experiência do usuário.
+
+<p>
+  📱 **Telefone:** (18) 99124-3016
+  <br>
+  ✉️ **E-mail:** jesielvieira.dev@gmail.com
+</p>
 
 <p>
 <a href="https://jesi-portfolio.vercel.app/" title="Meu portfólio"><img height="40" src="https://github.spoko.space/icon?name=globe&color=0d87cd&size=40&circle=1&opacity=0.12" alt="Portfólio" /></a>
